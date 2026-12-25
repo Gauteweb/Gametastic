@@ -114,4 +114,4 @@ Your config (`~/.config/steamstats`) and cache (`~/.cache/steamstats`) are kept.
 
 ## License
 
-MIT
+GPL-3.0 — see [LICENSE](../LICENSE) for details.

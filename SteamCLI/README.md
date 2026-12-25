@@ -211,3 +211,7 @@ done
 - **Nothing happens when pressing the button**: OpenDeck runs commands through your shell — test the exact command in a terminal first, and check that the wrapper script is executable (`chmod +x`).
 - **Terminal flashes and closes**: the `read` pause is missing from the wrapper script.
 - **"Command not found"**: use absolute paths everywhere; OpenDeck may not inherit your interactive shell's `$PATH`.
+
+## License
+
+GPL-3.0 — see [LICENSE](../LICENSE) for details.
