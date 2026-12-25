@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="steamUsername" type="String">
+      <label>Steam username (vanity URL)</label>
+      <default></default>
+    </entry>
+    <entry name="steamApiKey" type="String">
+      <label>Steam Web API key</label>
+      <default></default>
+    </entry>
+    <entry name="sgdbApiKey" type="String">
+      <label>SteamGridDB API key (optional, for covers)</label>
+      <default></default>
+    </entry>
+    <entry name="updateInterval" type="Int">
+      <label>Update interval (minutes)</label>
+      <default>60</default>
+    </entry>
+    <entry name="showCovers" type="Bool">
+      <label>Show cover images</label>
+      <default>true</default>
+    </entry>
+    <entry name="maxGames" type="Int">
+      <label>Number of games to show</label>
+      <default>10</default>
+    </entry>
+  </group>
+</kcfg>

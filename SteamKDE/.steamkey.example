@@ -1,0 +1,6 @@
+# Copy this file to .steamkey (in ~/.config/steamstats/ or next to the
+# backend script) and fill in your own values.
+# .steamkey is listed in .gitignore and must never be uploaded anywhere.
+
+Username: yourvanityname
+Key: YOUR_STEAM_WEB_API_KEY

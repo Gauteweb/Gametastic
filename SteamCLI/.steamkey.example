@@ -1,0 +1,5 @@
+# Copy this file to .steamkey and fill in your own values.
+# .steamkey is listed in .gitignore and must never be uploaded to GitHub.
+
+Username: yourvanityname
+Key: YOUR_STEAM_WEB_API_KEY
