@@ -25,9 +25,5 @@
       <label>Show cover images</label>
       <default>true</default>
     </entry>
-    <entry name="maxGames" type="Int">
-      <label>Number of games to show</label>
-      <default>10</default>
-    </entry>
   </group>
 </kcfg>

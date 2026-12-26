@@ -72,13 +72,6 @@ ColumnLayout {
             value: Plasmoid.configuration.updateInterval
             onValueChanged: Plasmoid.configuration.updateInterval = value
         }
-
-        Controls.Label { text: "Number of games:" }
-        Controls.SpinBox {
-            from: 3; to: 10
-            value: Plasmoid.configuration.maxGames
-            onValueChanged: Plasmoid.configuration.maxGames = value
-        }
     }
 
     Controls.CheckBox {
