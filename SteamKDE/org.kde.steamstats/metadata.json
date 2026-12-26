@@ -8,7 +8,7 @@
         "FormFactors": ["desktop", "panel"],
         "Icon": "steam",
         "Id": "org.kde.steamstats",
-        "License": "MIT",
+        "License": "GPL-3.0",
         "Name": "Gametastic for Steam - KDE Plasma Edition",
         "Version": "1.2.0"
     },
