@@ -10,7 +10,7 @@
         "Id": "org.kde.steamstats",
         "License": "GPL-3.0",
         "Name": "Gametastic for Steam - KDE Plasma Edition",
-        "Version": "1.2.0"
+        "Version": "1.2.1"
     },
     "X-Plasma-API": "declarativeappletscript",
     "X-Plasma-API-Minimum-Version": "6.0",
