@@ -575,7 +575,7 @@ def main():
 
         # 2. Fetch recently played games + owned games (for last-played date)
         progress.update(task, description="Fetching recently played games...")
-        games = api.get_recently_played(steam_id, count=5)
+        games = api.get_recently_played(steam_id, count=10)
 
         progress.update(task, description="Fetching game library...")
         owned = api.get_owned_games(steam_id)
@@ -585,7 +585,14 @@ def main():
         console.print("Play something first, or check that your profile is public.")
         sys.exit(0)
 
-    # 3. Enrich recently played games
+    # 3. Sort by last played date (from GetOwnedGames) and keep the 6 newest,
+    #    same as SteamKDE. Note: GetRecentlyPlayedGames sorts by playtime in the
+    #    last 2 weeks, NOT by last played — which is why we fetch 10 and show 6.
+    games.sort(key=lambda g: owned.get(g["appid"], {}).get("rtime_last_played", 0),
+               reverse=True)
+    games = games[:6]
+
+    # Enrich the selected games
     enriched_recent = enrich_games(api, steam_id, games, owned)
     # Sort: most recently played first (newest at top). Games without a date end up at the bottom.
     enriched_recent.sort(key=lambda g: g["last_played"] or 0, reverse=True)
@@ -599,7 +606,7 @@ def main():
     enriched_most = enrich_games(api, steam_id, most_played_games, owned)
     # Already sorted by playtime_forever (desc)
 
-    # 5. Show "Last 5 games" — header boxes side by side
+    # 5. Show "Last games" — header boxes side by side
     console.print()
     games_panel = Panel(
         f"[bold cyan]Last {len(enriched_recent)} games for[/bold cyan] [bold green]{username}[/bold green]",
