@@ -5,35 +5,31 @@ A command-line application that shows your recently played Steam games with play
 ## Screenshot
 
 ```
-╭─────────────────────────────────────────────────────────╮ ╭──────────────────────────────────────────────────────────╮
-│ Last 10 games for yourusername                          │ │ Gametastic for Steam - CLI Edition                       │
-╰────────────── Steam ID: 76561198000000000 ──────────────╯ ╰──────────────── Fetched 2026-12-22 13:58 ────────────────╯
+╭──────────────────────────────────────────────────────────╮ ╭──────────────────────────────────────────────────────────╮
+│ Last 6 games for yourusername                            │ │ Gametastic for Steam - CLI Edition                       │
+╰────────────── Steam ID: 76561198000000000 ───────────────╯ ╰──────────────── Fetched 2026-12-26 13:47 ────────────────╯
 
-┏━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
-┃#  ┃Game                                     ┃Last      ┃     Time ┃     Ach. ┃Genre      ┃Latest ach.         ┃Year  ┃
-┡━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
-│1  │FINAL FANTASY VII REMAKE IN...           │2d        │    3.2 h │     6/63 │Action     │Gotta Start Somewh… │2022  │
-│2  │Cloudpunk                                │3d        │   19.4 h │    38/79 │Adventure  │A Song about Home   │2020  │
-│3  │Call of Juarez Gunslinger                │3d        │    2.2 h │     3/26 │Action     │For Massive Damage  │2013  │
-│4  │No Rest for the Wicked                   │1w        │   12.5 h │        — │Action     │—                   │2024  │
-│5  │Screamer                                 │1w        │    4.2 h │     2/50 │Racing     │Smooth race         │2026  │
-│6  │Spyro™ Reignited Trilogy                 │1w        │   34 min │    2/105 │Action     │Light My Fire       │2019  │
-│7  │Ultros                                   │1w        │   50 min │     0/31 │Adventure  │—                   │2024  │
-│8  │Path of Exile 2                          │—         │   17 min │     0/25 │Action     │—                   │2026  │
-│9  │Eldkin Demo                              │—         │   10 min │        — │Adventure  │—                   │2026  │
-│10 │The Vast White Demo                      │—         │    2 min │        — │Adventure  │—                   │2025  │
-└───┴─────────────────────────────────────────┴──────────┴──────────┴──────────┴───────────┴────────────────────┴──────┘
+┏━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃#  ┃Game                                     ┃Last       ┃     Time ┃     Ach. ┃Genre      ┃Latest ach.         ┃Year  ┃
+┡━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│1  │STAR WARS: Galactic Racer™               │Today      │    1.4 h │     2/49 │Action     │Impeding!           │2026  │
+│2  │Cloudpunk                                │Yesterday  │   19.5 h │    38/79 │Adventure  │A Song about Home   │2020  │
+│3  │REPLACED                                 │Yesterday  │    3.9 h │     4/34 │Action     │Machine Learning    │2026  │
+│4  │No Rest for the Wicked                   │2d         │   13.4 h │        — │Action     │—                   │2024  │
+│5  │Red Dead Redemption 2                    │3d         │   44.1 h │     9/51 │Action     │Settling Feuds      │2019  │
+│6  │FINAL FANTASY VII REMAKE IN...           │6d         │    3.2 h │     6/63 │Action     │Gotta Start Somewh… │2022  │
+└───┴─────────────────────────────────────────┴───────────┴──────────┴──────────┴───────────┴────────────────────┴──────┘
 
 Ach. = unlocked/total achievements (color: green ≥80%, yellow ≥40%, red <40%). Last = last time played. Data: Steam Web API + Steam Store.
 
-╭───────────────────── Steam Profile ─────────────────────╮ ╭──────────────────── Local Gaming Rig ────────────────────╮
-│ Level 9  (969 XP)  — 31 XP to level 10                  │ │ CPU:        AMD Ryzen 7 5800X 8-Core  [8c/16t]           │
-│ Badges:      7 badges (969 XP total)                    │ │ RAM:        6.6 GB / 31 GB used (24 GB free)             │
-│ Library:     186 games (164 played)                     │ │ GPU:        NVIDIA GeForce RTX 4060 Ti  (NVIDIA          │
-│ Total time:  1,275 hours                                │ │ 620.85.02)                                               │
-│ Most played: Days Gone (102 h)                          │ │ VRAM:       8188 MiB                                     │
-╰─────────────────────────────────────────────────────────╯ │ Disk (/):   948 GB free of 1.9 TB (50% used)             │
-                                                            ╰──────────────────────────────────────────────────────────╯
+╭───────────────────── Steam Profile ──────────────────────╮ ╭──────────────────── Local Gaming Rig ────────────────────╮
+│ Level 9  (970 XP)  — 30 XP to level 10                   │ │ CPU:        AMD Ryzen 7 5800X 8-Core  [8c/16t]           │
+│ Badges:      7 badges (970 XP total)                     │ │ RAM:        8,1 GB / 31 GB used (23 GB free)             │
+│ Library:     187 games (165 played)                      │ │ GPU:        NVIDIA GeForce RTX 4060 Ti  (NVIDIA          │
+│ Total time:  1,278 hours                                 │ │ 620.85.02)                                               │
+│ Most played: Days Gone (102 h)                           │ │ VRAM:       8188 MiB                                     │
+╰──────────────────────────────────────────────────────────╯ │ Disk (/):   956 GB free of 1,9 TB (49% used)             │
+                                                             ╰──────────────────────────────────────────────────────────╯
 ```
 
 The table is **responsive** — it fills the entire terminal window and adjusts column widths automatically. The boxes at the top and bottom are shown side by side (50/50) and stack vertically on narrow terminals.
